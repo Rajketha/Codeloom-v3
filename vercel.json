@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "public": true,
+  "framework": "nextjs",
+  "name": "codeloom-v3-universal",
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "github": {
+    "silent": true
+  }
+}
